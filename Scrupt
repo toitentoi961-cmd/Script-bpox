@@ -1,0 +1,7 @@
+-- this script created at https://hoannhatz.github.io/ezscript
+getgenv().ScriptTitle = "Khang roblox"
+getgenv().ScriptSubTitle = "No key"
+getgenv().ScriptImage = "https://i.ibb.co/HLhV5jMJ/1000019385.png"
+getgenv().ScriptAuthorName = "Khang hub"
+getgenv().ScriptAuthorSubTitle = "Author Info"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
